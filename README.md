@@ -26,12 +26,13 @@ Promover a aprendizagem de forma interativa e educativa, incentivando o estudo a
    
    cd Bizu-Quiz
    
-3. Execute `python -m http.server 8000` na raiz do repositório e acesse http://localhost:8000. Para publicar no Cloudflare Pages, use a raiz como diretório de saída e `exit 0` como comando de build.
+3. Abra o arquivo `index.html` no navegador de sua preferência.
 
 Não é necessário instalar dependências ou configurar servidores — o projeto roda direto no navegador.
 
  > ESTRUTURA DO PROJETO
 
+- index.html (página inicial; redireciona para Pasta-html/index.html)
 - creditos (créditos do programa)
 - parabens (página para quando você acerta todas as questões)
 - pasta-html (pasta principal, contendo os códigos das escolhas, tutoial e easter egg)

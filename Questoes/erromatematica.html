@@ -122,8 +122,39 @@
       outline-offset: 2px;
     }
 
+      /* ===== Responsivo (mobile) ===== */
+    @media (max-width: 600px) {
+      main {
+        padding: 16px;
+      }
+
+      .card {
+        padding: 16px;
+        gap: 16px;
+      }
+
+      h1 {
+        font-size: 28px;
+      }
+
+      p {
+        font-size: 16px;
+      }
+
+      .visual img {
+        border-width: 4px;
+      }
+
+      .actions {
+        width: 100%;
+      }
+
+      .btn {
+        flex: 1 1 140px;
+      }
+    }
+
   </style>
-<link rel="stylesheet" href="../assets/acessibilidade.css">
 </head>
 
 <body>
@@ -132,7 +163,7 @@
       
       <div class="visual" aria-hidden="true">
        
-        <img src="WhatsApp%20Image%202026-07-13%20at%2017.35.11.jpeg" alt="Ilustração de erro" />
+        <img src="WhatsApp Image 2026-07-13 at 17.35.11.jpeg" alt="Ilustração de erro" />
        
         
       </div>
@@ -153,7 +184,7 @@
   <script>
     (function () {
       const goToStart = () => {
-        location.replace('matematica.html');
+        location.replace('matematica/matematica.html');
       };
 
       const goToIndex = () => {
@@ -174,7 +205,6 @@
       });
     })();
   </script>
-<script src="../assets/multimidia.js" data-bizu-multimidia="1" data-track="quiz" data-effect="fail"></script>
 </body>
 
 </html>

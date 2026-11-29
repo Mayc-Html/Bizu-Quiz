@@ -59,3 +59,48 @@ background-color: rgb(255, 255, 255); ;
   transform: scale(2.0)
   
 }
+
+
+/* ===== Responsivo (mobile) ===== */
+@media (max-width: 600px) {
+    /* a imagem continua como fundo, ocupando a largura da tela no topo; os botoes ficam abaixo dela */
+    body {
+        margin: 0;
+        background-size: 100% auto;
+        background-position: top center;
+    }
+
+    .botoes {
+        box-sizing: border-box;
+        height: auto;
+        min-height: 100vh;
+        justify-content: flex-start;
+        gap: 18px;
+        padding: calc(66.67vw + 12px) 16px 16px;
+    }
+
+    .botao {
+        width: 100%;
+        max-width: 500px;
+        height: 72px;
+        padding: 10px 16px;
+        border-width: 5px;
+        font-size: 24px;
+    }
+
+    .created-by {
+        margin: 8px 16px 24px;
+    }
+}
+
+/* celular deitado: pouca altura disponivel */
+@media (max-height: 500px) and (orientation: landscape) {
+    .botoes {
+        gap: 12px;
+    }
+
+    .botao {
+        height: 60px;
+        font-size: 22px;
+    }
+}

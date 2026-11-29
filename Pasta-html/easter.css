@@ -45,3 +45,16 @@ body {
     color: rgb(255, 0, 0);
     
 }
+
+/* ===== Responsivo (mobile) ===== */
+@media (max-width: 600px) {
+    body {
+        padding: 16px;
+        box-sizing: border-box;
+    }
+
+    .texto-curioso {
+        font-size: 1.6rem;
+        letter-spacing: 1px;
+    }
+}

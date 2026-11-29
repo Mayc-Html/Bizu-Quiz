@@ -6,26 +6,26 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Português</title>
   <link rel="stylesheet" href="../questoes.css">
-<link rel="stylesheet" href="../../assets/acessibilidade.css">
 </head>
 
-<body class="bizu-quiz">
-<main>
-<div class="comeco">
-        <div class="numerador bizu-sr" id="progresso-questao">Questão 1</div>
+<body>
 
-        <h1 class="pergunta" id="pergunta" tabindex="-1" aria-describedby="progresso-questao"></h1>
+  
+    <div class="comeco">
+        <div class="numerador">1.</div>
+
+        <h1 class="pergunta" id="pergunta"></h1>
     </div>
 
     <div class="botoes">
         <ul>
-            <li><button onclick="responder(0)" id="bt1"></button></li>
+            <button onclick="responder(0)" id="bt1"></button>
 
-            <li><button onclick="responder(1)" id="bt2"></button></li>
+            <button onclick="responder(1)" id="bt2"></button>
 
-            <li><button onclick="responder(2)" id="bt3"></button></li>
+            <button onclick="responder(2)" id="bt3"></button>
 
-            <li><button onclick="responder(3)" id="bt4"></button></li>
+            <button onclick="responder(3)" id="bt4"></button>
         </ul>
 
     </div>
@@ -33,8 +33,9 @@
     <div>
         <p class="credito">@CREATED BY: BIZURADOS</p>
     </div>
-</main>
-<script>
+
+
+  <script>
 
     const perguntas = [
 
@@ -164,7 +165,7 @@
         perguntas[perguntaAtual].respostas[3];
 
       document.querySelector(".numerador").innerText =
-        "Questão " + (perguntaAtual + 1) + " de " + perguntas.length;
+        (perguntaAtual + 1) + ".";
     }
 
     function responder(opcao) {
@@ -176,11 +177,10 @@
         if (perguntaAtual < perguntas.length) {
 
           carregarPergunta();
-            document.getElementById("pergunta").focus();
 
         } else {
 
-          window.location.href = "../../parabens/parabens.html?materia=" + encodeURIComponent("Português");
+          window.location.href = "../../parabens/parabens.html?materia=portugues";
 
         }
 
@@ -195,7 +195,29 @@
     carregarPergunta();
 
   </script>
-<script src="../../assets/multimidia.js" data-bizu-multimidia="1" data-track="quiz" data-effect="start"></script>
+
+   <audio id="efeito" src="../../songs/okay-lets-go_buBmJye (2).mp3"></audio>
+
+    <audio id="musica" src="../../songs/Bully - Walk Theme - [Music] (HD)(MP3_320K).mp3" loop></audio>
+
+<script>
+
+window.onload = async () => {
+
+    const efeito = document.getElementById("efeito");
+    const musica = document.getElementById("musica");
+
+    await efeito.play();
+
+    efeito.onended = () => {
+        musica.play();
+    }
+
+}
+
+</script>
+
+
 </body>
 
 

@@ -16,3 +16,17 @@ body{
     color: white;
     
 }
+
+/* ===== Responsivo (mobile) ===== */
+@media (max-width: 600px) {
+    /* a imagem do tutorial desce para nao ficar escondida atras do botao Voltar */
+    body {
+        background-position: left 72px;
+    }
+
+    .botao-genio {
+        margin: 4px;
+        padding: 12px 28px;
+        font-size: 18px;
+    }
+}

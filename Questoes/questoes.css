@@ -92,3 +92,63 @@ button:active {
 ul {
     list-style-type: none;
 }
+
+/* ===== Responsivo (mobile) ===== */
+
+/* Em telas de toque nao existe "hover": evita o botao ficar ampliado/branco depois do toque */
+@media (hover: none) {
+    button:hover:not(:active) {
+        transform: none;
+        color: inherit;
+    }
+}
+
+@media (max-width: 700px) {
+    html,
+    body {
+        overflow-x: hidden;
+    }
+
+    body {
+        margin-top: 16px;
+    }
+
+    .numerador {
+        width: 64px;
+        height: 64px;
+        margin: 8px 12px;
+        font-size: 34px;
+    }
+
+    .pergunta {
+        font-size: 26px;
+        line-height: 1.25;
+        margin: 16px 16px 0;
+        overflow-wrap: anywhere;
+    }
+
+    .botoes ul {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 14px;
+        margin: 28px auto 0;
+        padding: 0 16px;
+        max-width: 420px;
+    }
+
+    button {
+        width: 100%;
+        height: auto;
+        min-height: 64px;
+        padding: 10px 12px;
+        font-size: 20px;
+    }
+
+    button.hover-reveal::after {
+        font-size: 20px;
+    }
+
+    .credito {
+        font-size: 16px;
+        margin: 32px 16px 24px;
+    }
+}
